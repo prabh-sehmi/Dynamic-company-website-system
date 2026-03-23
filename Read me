@@ -1,0 +1,100 @@
+# 🌐 Dynamic Company Website System
+
+A dynamic company website built using Node.js, Express, and EJS that renders content from JSON files. This project allows easy content management without needing a database.
+
+---
+
+## 📌 Overview
+
+This project is a dynamic website system designed for companies to manage and display their content efficiently. Instead of using a database, it utilizes JSON files to store and serve data, making it lightweight and easy to maintain.
+
+It is ideal for small businesses, portfolios, or startup websites that need dynamic pages without complex backend infrastructure.
+
+---
+
+## ✨ Features
+
+* 🔹 Dynamic page rendering using EJS templates
+* 🔹 JSON-based data management (no database required)
+* 🔹 Clean and modular Express.js structure
+* 🔹 Easily customizable content
+* 🔹 Fast and lightweight
+* 🔹 SEO-friendly page structure
+
+---
+
+## 🛠️ Tech Stack
+
+* **Backend:** Node.js, Express.js
+* **Templating Engine:** EJS
+* **Data Storage:** JSON files
+* **Frontend:** HTML, CSS, JavaScript
+
+---
+
+## ⚙️ Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/prabh-sehmi/dynamic-company-website.git
+   ```
+
+2. Navigate into the project directory:
+
+   ```bash
+   cd dynamic-company-website
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the server:
+
+   ```bash
+   node app.js
+   ```
+
+   or (if using nodemon):
+
+   ```bash
+   nodemon app.js
+   ```
+
+---
+
+##  Usage
+
+* Open your browser and go to:
+
+  ```
+  http://localhost:3000
+  ```
+* Modify JSON files to update website content
+* Update EJS templates to change layout and design
+
+---
+
+## 📂 Project Structure
+
+```
+project-root/
+│── views/          # EJS templates
+│── public/         # Static files (CSS, JS, images)
+│── routes/         # Express routes
+│── data/           # JSON files (content storage)
+│── app.js          # Main server file
+│── package.json
+```
+
+---
+
+## 🔧 How It Works
+
+* Express handles routing and server logic
+* EJS dynamically renders HTML pages
+* JSON files act as a simple data source
+* Data is passed from backend to frontend templates
