@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title><%= company.name %></title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+    <header class="header">
+        <div class="container d-flex justify-content-between align-items-center py-3">
+            <span class="fs-4 fw-bold"><%= company.name %></span>
+             <!-- Navigation -->
+            <ul class="nav">
+            <li class="nav-item">
+                <a href="/glen_group" class="nav-link active">Visit our Parent company</a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">Services</a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">About</a>
+            </li>
+            </ul>
+         </div>
+    </header>
+
+<body>
+
+    <section class="background-video">
+        <!-- Video -->
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="/images/<%= company.video %>" type="video/mp4">
+        </video>
+
+        <!-- Text on top -->
+        <div class="video-content">
+            <h1>Welcome to <%=company.name %></h1>
+            <p><%=company.video_des %></p>
+        </div>
+    </section> 
+
+    <%- include('company') %>
+
+
+</body>
+   <footer class="footer">
+
+  <div class="container">
+
+    <!-- Newsletter -->
+    <div class="footer-top">
+      <h5>Subscribe to our newsletter</h5>
+      <p>Monthly updates and exciting news from us.</p>
+
+      <form class="subscribe-form">
+        <input type="email" placeholder="Enter your email">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+      <p>© 2025 Company, Inc. All rights reserved.</p>
+
+      <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</html>

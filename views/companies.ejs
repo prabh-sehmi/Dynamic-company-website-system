@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>All Companies</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<header class="header">
+        <div class="container d-flex justify-content-between align-items-center py-3">
+            <span class="fs-4 fw-bold">Glen Group Of Companies</span>
+             <!-- Navigation -->
+            <ul class="nav">
+            <li class="nav-item">
+                <a href="#" class="nav-link">Services</a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">About</a>
+            </li>
+            </ul>
+         </div>
+    </header>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="/stylesheet/companies.css">
+</head>
+
+<body>
+
+  <div class="container main-container">
+    <h1>All Companies</h1>
+
+    <!-- YOUR CODE (UNCHANGED) -->
+    <ul class="company-list">
+      <% companies.forEach(company => { %>
+        <li class="company-item">
+          <a href="/glen_group/<%= company.slug %>">
+            <%= company.name %>
+          </a>
+        </li>
+      <% }) %>
+    </ul>
+  </div>
+
+</body>
+<footer class="footer">
+    <!-- Bottom -->
+    <div class="footer-bottom">
+      <p>© 2025 Company, Inc. All rights reserved.</p>
+
+      <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</html>

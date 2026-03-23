@@ -1,0 +1,73 @@
+{
+  "slug": "glen-recruiters",
+  "name": "GLEN RECRUITERS",
+  "css": "glen-recruiters.css",
+  "script":"glen-recruiters.js",
+  "video":"videoGlenRecruiters.mp4",
+  "video_des":"Keeping Traffic Moving, Safely.",
+
+  "statistics":[
+    {
+      "type": "client",
+      "value":500
+    },
+    {
+      "type":"projects",
+      "value":1200
+    },
+    {
+      "type": "years",
+      "value":5
+    },
+    {
+      "type":"successrate",
+      "value":98
+    }
+  ],
+
+  "hero":{
+    "title":"Connecting talented professionals with leading companies for successful career growth",
+    "content":"We specialize in matching skilled professionals with the right opportunities. Our recruitment services help companies find top talent while guiding candidates toward rewarding careers. With industry expertise and a personalized approach, we streamline hiring processes and ensure the perfect fit for both employers and job seekers across various sectors.",
+    "image":"https://f.hubspotusercontent40.net/hubfs/483440/HR%20manager%20resized%20compressed.png"
+  },
+
+  "card":[
+    {
+      "image":"https://media.smallbiztrends.com/2026/02/Ve7JkWwz-key-takeaways.jpg",
+      "detail":"Talent acquisition services for companies across multiple industries"
+    },
+    {
+      "image":"https://cdn.outrank.so/08f2d803-da28-49f5-b6e8-1a8a47737867/5cda40c5-9b60-4095-b396-8aeee8429deb.jpg",
+      "detail":"Career guidance and job placement support for candidates"
+    },
+    {
+      "image":"https://www.carringtonwest.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBekduY1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ%3D%3D--4fbb932641a3f785713f89258341ecf75418104a/Handshakes%20%287%29.jpg",
+      "detail":"Efficient hiring process with pre-screened qualified professionals"
+    }
+  ],
+
+
+  "faqs":[
+    {
+      "id":"one",
+      "ques":"What industries do you recruit for?",
+      "ans":"We work across multiple industries including IT, finance, and operations."
+    },
+    {
+      "id":"two",
+      "ques":"Do you help job seekers?",
+      "ans":"Yes, we assist candidates in finding suitable roles."
+    },
+    {
+      "id":"three",
+      "ques":"How fast is your hiring process?",
+      "ans":"We ensure quick and efficient hiring with pre-screened candidates."
+    },
+    {
+      "id":"four",
+      "ques":"Do you provide customized hiring solutions?",
+      "ans":"Yes, we tailor recruitment strategies based on company needs."
+    }
+  ]
+  
+}

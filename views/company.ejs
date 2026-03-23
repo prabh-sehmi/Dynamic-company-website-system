@@ -1,0 +1,130 @@
+
+<link rel="stylesheet" href="/stylesheet/<%= company.css %>">
+
+<!-- stats -->
+
+
+<% if (company.statistics) { %>
+
+<section class="stats">
+  <div class="container">
+    <div class="stats-row">
+
+      <% company.statistics.forEach(stat => { %>
+
+        <div class="stat">
+          <h2 class="counter" data-target="<%= stat.value %>">0</h2>
+          <p><%= stat.type %></p>
+        </div>
+
+      <% }) %>
+
+    </div>
+  </div>
+</section>
+
+<% } %>
+
+<!-- hero section -->
+
+<% if (company.hero) { %>
+    <section>
+        <div class="container my-5"> <div class="row p-4 pb-0 pe-lg-0 pt-lg-5 align-items-center rounded-3 border shadow-lg"> 
+            <div class="col-lg-7 p-3 p-lg-5 pt-lg-3"> 
+              <h1 class="display-4 fw-bold lh-1 text-body-emphasis"><%= company.hero.title %></h1> 
+                <p class="lead"><%= company.hero.content %></p> 
+
+                <div class="d-grid gap-2 d-md-flex justify-content-md-start mb-4 mb-lg-3"> 
+                </div> 
+            </div> 
+            <div class="col-lg-4 offset-lg-1 p-0 overflow-hidden shadow-lg"> 
+                <img class="rounded-lg-3" src="<%= company.hero.image %>" alt="" width="720"> </div> </div> </div>
+                <% } %>
+    </section>
+
+  <!-- cards section -->
+
+<% if (company.card) { %>
+
+<section class="container pb-5">
+  <div class="d-flex gap-3">
+
+    <% company.card.forEach(stat => { %>
+
+      <div class="card flex-fill">
+        <img src="<%= stat.image %>" class="card-img-top" alt="Image">
+
+        <div class="card-body">
+          <p><%= stat.detail %></p>
+        </div>
+      </div>
+
+    <% }) %>
+
+  </div>
+</section>
+
+<% } %>
+
+<!-- reviews section -->
+
+<% if (company.review) { %>
+
+<section>
+  <div class="container px-4 py-5">
+
+    <h2 class="pb-2 border-bottom">Customer Reviews</h2>
+
+    <div class="row g-4 py-5">
+
+      <% company.review.forEach(stat => { %>
+
+        <div class="col-lg-4 d-flex align-items-start">
+
+          <div>
+            <h3 class="fs-4"><%= stat.title %></h3>
+            <p><%= stat.detail %></p>
+          </div>
+
+        </div>
+
+      <% }) %>
+
+    </div>
+
+  </div>
+</section>
+
+<% } %>
+
+ <!-- FAQs accordion -->
+
+ <% if (company.faqs) { %>
+<section>    
+      <div class="accordion" id="accordionExample">
+        <h5>FAQs</h5>
+          <div class="accordion-item">
+            <% company.faqs.forEach(stat => { %>
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapse<%= stat.id %>">
+                <%= stat.ques %>
+              </button>
+            </h2>
+            <div id="collapse<%= stat.id %>"
+                class="accordion-collapse collapse show"
+                data-bs-parent="#accordionExample">
+
+              <div class="accordion-body">
+                <%= stat.ans %>
+              </div>
+            </div>
+            <% }) %>
+      </div>
+  </div>
+</section>
+
+<% } %>
+
+<script src="/script/<%= company.script%>"></script>      

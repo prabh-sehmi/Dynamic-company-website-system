@@ -1,0 +1,87 @@
+{
+  "slug": "glen-traffic",
+  "name": "GLEN TRAFFIC",
+  "css": "glen-traffic.css",
+  "script":"glen-traffic.js",
+  "video":"videoGlenTraffic.mp4",
+  "video_des":"Keeping Traffic Moving, Safely.",
+
+  "statistics":[
+    {
+      "type": "client",
+      "value":500
+    },
+    {
+      "type":"projects",
+      "value":1200
+    },
+    {
+      "type": "years",
+      "value":5
+    },
+    {
+      "type":"successrate",
+      "value":98
+    }
+  ],
+
+  "hero":{
+    "title":"Smart traffic solutions ensuring safer roads and smoother daily commutes",
+    "content":"We provide advanced traffic management solutions designed to improve road safety and efficiency. Our systems help reduce congestion, enhance monitoring, and ensure smoother transportation for everyone. With innovative technology and expert planning, we aim to create safer, smarter, and more reliable road networks for modern cities and growing communities.",
+    "image":"https://cdn.shopify.com/s/files/1/0107/7359/4169/files/Traffic_Control_Road_Works_Maintenance_Safety_Cones_Road_Barriers_Road_Signs_Reflectivity_Standards_480x480.jpg?v=1675008154"
+  },
+
+  "card":[
+    {
+      "image":"https://www.westmorelandinjurylawyers.com/wp-content/uploads/2024/08/fender-bender.jpg",
+      "detail":"Intelligent traffic signal systems for efficient and automated road control"
+    },
+    {
+      "image":"https://images.unsplash.com/photo-1696238560111-4011f31a90c6?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y2l0eSUyMHRyYWZmaWN8ZW58MHx8MHx8fDA%3D",
+      "detail":"Real-time traffic monitoring using advanced cameras and analytics"
+    },
+    {
+      "image":"https://c8.alamy.com/comp/DKCW88/orange-and-white-traffic-cone-protect-construction-site-in-new-york-DKCW88.jpg",
+      "detail":"Road safety solutions including signage, barriers, and smart alerts"
+    }
+  ],
+
+  "review":[
+    {
+      "title":"Excellent traffic management",
+      "detail":"Their system reduced congestion in our city significantly and improved daily commuting experience for everyone involved."
+    },
+    {
+      "title":"Reliable and efficient service",
+      "detail":"We saw immediate improvements in traffic flow and safety after implementing their solutions in our infrastructure."
+    },
+    {
+      "title":"Highly professional team",
+      "detail":"The team delivered on time and provided excellent support throughout the project lifecycle."
+    }
+  ],
+
+  "faqs":[
+    {
+      "id":"one",
+      "ques":"What services do you offer?",
+      "ans":"We provide traffic management systems, monitoring solutions, and road safety infrastructure."
+    },
+    {
+      "id":"two",
+      "ques":"Do you work with cities or private companies?",
+      "ans":"We work with both government bodies and private organizations."
+    },
+    {
+      "id":"three",
+      "ques":"Can your system reduce traffic congestion?",
+      "ans":"Yes, our smart systems optimize flow and reduce delays significantly."
+    },
+    {
+      "id":"four",
+      "ques":"Do you provide installation support?",
+      "ans":"Yes, we offer full setup, maintenance, and technical support."
+    }
+  ]
+  
+}

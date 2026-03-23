@@ -1,0 +1,47 @@
+{
+  "slug": "karas-security",
+  "name": "KARAS SECURITY",
+  "css": "karas-security.css",
+  "script":"karas-security.js",
+  "video":"videoKarasSecurity.mp4",
+  "video_des":"Keeping you, Safely.",
+
+ 
+
+  "hero":{
+    "title":"Advanced security solutions protecting people, property, and businesses every day",
+    "content":"We deliver comprehensive security services designed to safeguard people, assets, and operations. From surveillance systems to on-ground personnel, our solutions are tailored to meet modern security challenges. With cutting-edge technology and trained professionals, we ensure reliable protection, quick response, and peace of mind for homes, businesses, and organizations.",
+    "image":"https://stealth-group.com/wp-content/uploads/2020/07/hiring-a-security-guard-company-372x284.jpeg"
+  },
+
+  "card":[
+    {
+      "image":"https://images.openai.com/static-rsc-3/o8W0rJ28vLFAriTiwxqdoJBZsdSASR62p5FVbf0Vj1emrRcHdJhe6Gn9jyRvYpk_9bdU4Z0iSfyDubQV8oGt0iDehX2ch0vlKhMuFTs-X7g?purpose=inline",
+      "detail":"24/7 surveillance systems with high-definition monitoring and alerts"
+    },
+    {
+      "image":"https://images.openai.com/static-rsc-3/LQ464CyNi4aMVCvPr0GG37wjfgLF2eTSGJ6ISIrFTocnGVUo8G2Ta9a8QaOVq16y1nAYFwVeImiBTS5tNTrOXwThlX7NrTp6oCCW0x7QeZw?purpose=inline",
+      "detail":"Professional security personnel trained for all environments"
+    },
+    {
+      "image":"https://www.security.org/app/uploads/2022/01/ADT-Home-Security-Camera-Day-and-Night.jpg",
+      "detail":"Access control and alarm systems for complete property protection"
+    }
+  ],
+
+  "review":[
+    {
+      "title":"Outstanding protection service",
+      "detail":"Their team ensures complete safety and responds quickly to any situation with professionalism and efficiency."
+    },
+    {
+      "title":"Trusted security partner",
+      "detail":"We rely on their systems and staff for daily security needs without any concerns."
+    },
+    {
+      "title":"Excellent monitoring systems",
+      "detail":"Their surveillance technology is reliable and provides real-time updates at all times."
+    }
+  ]
+  
+}

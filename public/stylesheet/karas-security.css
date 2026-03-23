@@ -1,0 +1,306 @@
+body{
+    background-color: white;
+}
+
+/* Header background */
+.header {
+  background: #ff0000; /* black background */
+}
+
+/* Logo */
+.logo {
+  color: white;
+}
+
+/* Nav links */
+.nav-link {
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  color: #ccc;
+}
+
+/* Active button (black button style) */
+.nav-link.active {
+  background: white;
+  color: black;
+  border-radius: 5px;
+  padding: 6px 12px;
+}
+
+
+span{
+    color: white;
+}
+
+/* background-video */
+
+.background-video {
+  position: relative;
+  height: 80vh;
+  overflow: hidden;
+}
+
+/* Video */
+.bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+}
+
+/* Dark overlay */
+.background-video::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 0;
+}
+
+/* Text */
+.video-content {
+  position: relative;
+  z-index: 1;
+  color: white;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.video-content h1 {
+  font-size: 50px;
+}
+
+.video-content p {
+  font-size: 20px;
+}
+
+/* stats section */
+
+.stats {
+  background: #f8f9fa;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.stats-row {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.stat {
+  flex: 1;
+  min-width: 150px;
+}
+
+.stat h2 {
+  font-size: 40px;
+  color: #000;
+}
+
+.stat p {
+  color: #555;
+}
+
+
+
+/* ===== CARDS SECTION ===== */
+.card-container {
+  display: flex;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.card {
+  flex: 1; /* 🔥 3 equal cards in one row */
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.card-img-top {
+  background: #6c757d;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+button {
+  padding: 6px 12px;
+  border: none;
+  background: #0d6efd;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0b5ed7;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column; /* stack cards */
+  }
+}
+
+/* accordian */
+
+.accordion {
+  max-width: 700px;  /* 🔥 control width */
+  margin: 40px auto; /* center it */
+}
+
+
+/* footer */
+.footer {
+  background: #000000; /* white background */
+  color: #222;         /* dark text */
+  padding: 50px 20px 20px;
+}
+
+/* Top section */
+.footer-top {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.footer-top h5 {
+  margin-bottom: 10px;
+}
+
+.footer-top p {
+  color: #555;
+}
+
+/* Form */
+.subscribe-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.subscribe-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 250px;
+}
+
+.subscribe-form button {
+  background: #000;   /* 🔥 black button */
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.subscribe-form button:hover {
+  background: #333;
+}
+
+.footer {
+  margin-top: auto;
+  background: #111;
+  color: white;
+  padding: 20px 40px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: white;
+  font-size: 14px;
+}
+
+.socials {
+  display: flex;
+  gap: 15px;
+}
+
+.socials a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.socials a:hover {
+  color: #ff4d4d;
+}
+
+.footer button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.footer button:hover {
+  background: darkred;
+}
+
+/* FORCE DARK THEME */
+body {
+  background-color: #121212 !important;
+  color: #ffffff !important;
+}
+
+/* Override Bootstrap backgrounds */
+.bg-body-tertiary,
+.bg-white {
+  background-color: #1e1e1e !important;
+}
+
+/* Override text */
+.text-body-emphasis,
+.text-body-secondary {
+  color: #ffffff !important;
+}
+
+/* Containers */
+.container {
+  background-color: transparent !important;
+}
+
+/* Cards */
+.card {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
