@@ -19,11 +19,7 @@ function getCompanies() {
     const data = JSON.parse(fs.readFileSync(filePath, "utf-8"));
     return data;
   });
-}
-
-app.get("/", (req, res) => {
-  res.render("temp");
-});
+};
 
 /* ROUTE 1: List all companies */
 app.get("/glen_group", (req, res) => {
@@ -39,7 +35,7 @@ app.get("/glen_group/:slug", (req, res) => {
   const company = companies.find(c => c.slug === slug);
 
   if (!company) {
-    return res.status(404).send("Company not found");
+    return res.status(404).render("404");
   }
 
   res.render("layout", { company });
